@@ -133,7 +133,7 @@ const id = {
   team: {
     eyebrow: "Tim",
     title: "Orang-orang di balik Tuntun.",
-    roles: { developer: "Coder", designer: "Designer" },
+    roles: { developer: "Product Engineer", designer: "Product Designer" },
     cta: "LinkedIn",
     ctaLabel: "Profil LinkedIn {name}",
   },
@@ -308,7 +308,7 @@ const en: Dictionary = {
   team: {
     eyebrow: "Team",
     title: "The people behind Tuntun.",
-    roles: { developer: "Coder", designer: "Designer" },
+    roles: { developer: "Product Engineer", designer: "Product Designer" },
     cta: "LinkedIn",
     ctaLabel: "{name} on LinkedIn",
   },
